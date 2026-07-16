@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>ThinkGeo.Dependency.MicrosoftVisualCRunTime140</id>
+    <version>14.5.4</version>
+    <authors>ThinkGeo LLC</authors>
+    <owners>ThinkGeo LLC</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE.txt</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <projectUrl>https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist</projectUrl>
+    <icon>icon.png</icon>
+    <iconUrl>https://cdn.thinkgeo.com/img/logo.png</iconUrl>
+    <readme>README.md</readme>
+    <description>App-local redistribution of the Microsoft Visual C++ 2015-2022 Runtime (14.44.35211.0) used by ThinkGeo native dependencies. DLLs are laid out under runtimes/&lt;rid&gt;/native so they flow into the application's publish output automatically; a build/&lt;package&gt;.targets file is included so classic .NET Framework projects also receive the DLLs in their build output. Includes vcruntime140, vcruntime140_1 (x64 only â€” x86 ABI does not use it), msvcp140, msvcp140_1, msvcp140_2, concrt140, and vccorlib140 for both win-x64 and win-x86. Minimum supported OS is Windows 10 / Windows Server 2016; UCRT (ucrtbase.dll and api-ms-win-crt-*.dll) is provided by the operating system and is intentionally not redistributed by this package. This package is a foundational component of ThinkGeo.Gdal.Dependency.Windows / ThinkGeo.Dependency.Cad / ThinkGeo.Dependency.Oracle / ThinkGeo.Dependency.FileGeoDatabase and should not be referenced directly by application projects.</description>
+    <summary>App-local Microsoft Visual C++ 2015-2022 runtime (14.44.35211.0) for ThinkGeo native packages.</summary>
+    <copyright>Microsoft Visual C++ Runtime DLLs (c) Microsoft Corporation; redistributed per the Microsoft Visual Studio 2022 redistributable terms. Packaging (c) ThinkGeo LLC.</copyright>
+    <tags>thinkgeo native vcruntime msvc visualc redistributable</tags>
+  </metadata>
+</package>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+  <!--
+    Modern SDK-style projects (.NET Core / .NET 5+ / netstandard 2.0+) auto-flow
+    files under runtimes/<rid>/native into the publish output via the SDK's
+    NuGet-aware native asset resolution. No targets logic is needed there.
+
+    This targets file is a fallback for legacy consumers (classic .NET Framework
+    projects, projects without a resolved RID) so that the DLLs are still copied
+    to the output directory at build time.
+  -->
+
+  <PropertyGroup>
+    <_TGVCRuntime140PkgRoot>$(MSBuildThisFileDirectory)..\</_TGVCRuntime140PkgRoot>
+    <_TGVCRuntime140Rid Condition="'$(PlatformTarget)' == 'x86' Or '$(Platform)' == 'x86' Or '$(Prefer32Bit)' == 'true'">win-x86</_TGVCRuntime140Rid>
+    <_TGVCRuntime140Rid Condition="'$(_TGVCRuntime140Rid)' == ''">win-x64</_TGVCRuntime140Rid>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework' Or '$(_TGVCRuntime140ForceCopy)' == 'true'">
+    <_TGVCRuntime140Files Include="$(_TGVCRuntime140PkgRoot)runtimes\$(_TGVCRuntime140Rid)\native\*.dll" />
+    <None Include="@(_TGVCRuntime140Files)">
+      <Link>%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Visible>false</Visible>
+    </None>
+  </ItemGroup>
+
+</Project>

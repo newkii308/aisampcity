@@ -1,0 +1,11 @@
+[7/16/2026 1:45:56 AM] [WARNING] mysql_connect: no password specified
+[7/16/2026 1:50:33 AM] [WARNING] mysql_connect: no password specified
+[7/16/2026 5:51:36 AM] [WARNING] mysql_connect: no password specified
+[7/16/2026 5:51:36 AM] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'newlab_city''
+[7/16/2026 5:51:36 AM] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'newlab_city''
+[7/16/2026 5:51:36 AM] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'newlab_city''
+[7/16/2026 5:51:36 AM] [ERROR] CConnection::CConnection - establishing connection to MySQL database failed: #1049 'Unknown database 'newlab_city''
+[7/16/2026 5:59:14 AM] [ERROR] mysql_format: can't escape string 'new_admin'
+[7/16/2026 6:19:52 AM] [WARNING] mysql_connect: no password specified
+[7/16/2026 6:22:26 AM] [WARNING] mysql_connect: no password specified
+[7/16/2026 6:23:22 AM] [WARNING] mysql_connect: no password specified

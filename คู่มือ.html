@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEWLAB LIVING CITY — คู่มือ</title>
+  <style>
+    body { max-width: 900px; margin: 0 auto; padding: 32px 20px; background: #101820; color: #eef4f6; font: 16px/1.65 system-ui, sans-serif; }
+    h1, h2 { color: #63d5c5; } code { background: #22303a; padding: 2px 6px; border-radius: 4px; } .card { background: #18252e; padding: 20px; border-radius: 10px; margin: 16px 0; } table { width: 100%; border-collapse: collapse; } td, th { padding: 9px; border-bottom: 1px solid #30414d; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>NEWLAB LIVING CITY</h1>
+  <div class="card"><strong>เชื่อมต่อ:</strong> <code>82.26.104.149:7777</code><br>ต้องเปิด UDP 7777 ที่เราเตอร์และ Windows Firewall</div>
+  <h2>ระบบที่เล่นได้</h2>
+  <div class="card"><strong>บัญชี:</strong> สมัคร/เข้าสู่ระบบด้วย Dialog ภาษาไทย; ชื่อผู้ใช้ 3–24 ตัวอักษร, รหัสผ่านขั้นต่ำ 8 ตัวอักษร และอีเมลไม่บังคับ</div>
+  <div class="card"><strong>ตัวละคร:</strong> เลือกเพศ, ชื่อ, นามสกุล, วันเกิด แล้วเกิดที่ NEWLAB Central Plaza พร้อม skin ตามเพศ</div>
+  <div class="card"><strong>คำสั่ง:</strong> ยังไม่มีคำสั่ง custom — ใช้งานผ่าน UI ทั้งหมด</div>
+  <h2>ข้อจำกัดปัจจุบัน</h2>
+  <p>บัญชีเก็บในหน่วยความจำชั่วคราวและจะหายเมื่อรีสตาร์ตเซิร์ฟเวอร์ ระบบเงินจริง/ไอเทมจะพร้อมเมื่อเพิ่ม MySQL persistence</p>
+  <h2>ระบบที่กำลังพัฒนา</h2>
+  <table><tr><th>ระบบ</th><th>ความสามารถ</th></tr><tr><td>Inventory</td><td>น้ำหนัก, stack, durability, วันหมดอายุ</td></tr><tr><td>Bank</td><td>ฝาก, ถอน, โอน, ATM, ประวัติ</td></tr><tr><td>Phone</td><td>รายชื่อ, SMS, GPS, Marketplace</td></tr><tr><td>Vehicle / Housing</td><td>ความเป็นเจ้าของ, บำรุงรักษา, ค่าเช่า และ storage</td></tr><tr><td>Marketplace</td><td>การซื้อขายโดยผู้เล่นและราคาตามตลาด</td></tr></table>
+  <h2>ผู้ดูแล</h2>
+  <p>เปลี่ยน <code>rcon_password</code> ใน <code>server.cfg</code> ก่อนเปิดจริง แล้วใช้ <code>tools\run-server.ps1</code> เพื่อคอมไพล์และเปิดเซิร์ฟเวอร์</p>
+</body>
+</html>
